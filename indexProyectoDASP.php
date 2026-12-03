@@ -37,7 +37,8 @@
             <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Transformacion-Digital-BBVA.pdf" target="_blank">Transformacion-Digital-BBVA.pdf</a></li>
             <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Transformacion-Digital-SANTANDER.pdf" target="_blank">Transformacion-Digital-SANTANDER.pdf</a></li>
             <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Transformacion-Digital-TEDCAS.pdf" target="_blank">Transformacion-Digital-TEDCAS.pdf</a></li>
-            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Laboratoria-Bioquimica.pdf" target="_blank">Laboratoria-Bioquimica.pdf</a></li>
+            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Transformacion-Digital-NIKE.pdf" target="_blank">Transformacion-Digital-NIKE.pdf</a></li>
+            <li class="tema__practica tema__practica--pendiente"><a class="titulo-enlace" href="doc/Laboratorio-Bioquimica.pdf" target="_blank">Laboratorio-Bioquimica.pdf</a></li>
           </ul>
         </div>
       </div>
